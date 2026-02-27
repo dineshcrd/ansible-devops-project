@@ -1,0 +1,12 @@
+[app]
+10.25.128.91
+
+[db]
+10.25.128.90
+
+[monitor]
+10.25.128.92
+
+[all:vars]
+ansible_user=devops
+ansible_become=true

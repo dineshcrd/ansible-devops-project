@@ -1,0 +1,16 @@
+---
+- hosts: all
+  roles:
+    - docker
+
+- hosts: app
+  roles:
+    - app
+
+- hosts: db
+  roles:
+    - db
+
+- hosts: monitor
+  roles:
+    - monitor

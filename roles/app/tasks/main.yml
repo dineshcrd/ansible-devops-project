@@ -1,0 +1,14 @@
+---
+- name: Pull Nginx image
+  community.docker.docker_image:
+    name: nginx
+    source: pull
+
+- name: Run Nginx container
+  docker_container:
+    name: webapp
+    image: nginx
+    state: started
+    restart_policy: always
+    ports:
+      - "8080:80"
